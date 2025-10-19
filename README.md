@@ -5,8 +5,8 @@ Beginner Full Stack Developer
 -----------------------------
 
 * 🌍  I'm based in Bahrain
-* 🖥️  See my portfolio at [My Portfolio](http://www.alboori.info)
-* ✉️  You can contact me at [hussain@alboori.info](mailto:hussain@alboori.info)
+* 🖥️  See my portfolio at [My Portfolio](http://www.alboori.com)
+* ✉️  You can contact me at [hussain@alboori.com](mailto:hussain@alboori.com)
 * 🧠  I'm learning Golang and JS and HTML CSS
 
 <a href="https://www.github.com/hussainalboori" target="_blank" rel="noreferrer"><img
