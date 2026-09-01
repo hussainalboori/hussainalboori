@@ -1,6 +1,6 @@
 # Hi, I'm Hussain Alboori 👋
 
-**Full Stack Software Engineer & Systems Developer**  
+**Full Stack Software Engineer & Go Developer**  
 📍 Based in **Bahrain 🇧🇭** | 🌐 [alboori.com](http://www.alboori.com) | ✉️ [hussain@alboori.com](mailto:hussain@alboori.com)
 
 [![Portfolio](https://img.shields.io/badge/Website-alboori.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](http://www.alboori.com)
@@ -13,58 +13,57 @@
 
 ### 🚀 About Me
 
-I specialize in building performant web applications, resilient backend microservices, and modern cloud infrastructure. My focus is on crafting scalable code architecture using **Go**, **JavaScript/Node.js**, **Python**, and cloud-native tools.
+I build performant systems, developer tooling, and modern web applications. My core expertise lies in **Go (Golang)** systems programming, **TypeScript/Node.js**, **Docker containerization**, and **Flutter mobile development**.
 
-- 🔭 **Currently Building:** High-efficiency point-of-sale catalog solutions and automated API integration modules.
-- ⚡ **Core Strengths:** Full-Stack Architecture, REST & GraphQL APIs, Database Design, Containerization & Cloud Deployment.
-- 🎯 **Looking to Collaborate On:** Open-source Go utilities, microservice architectures, and modern web application frameworks.
-- 💬 **Ask Me About:** Backend API optimization, Linux deployment environments, and modern JavaScript design patterns.
+- 🔭 **Currently Focused On:** Scalable backend services in Go, developer productivity utilities, and containerized dev environments.
+- ⚡ **Core Strengths:** Concurrent Go Programming, Custom CLI Tools, Algorithmic Problem Solving, API Integrations & Dockerization.
+- 🎓 **Ecosystem:** Developer at Reboot01 (01Edu platform network).
+- 💬 **Ask Me About:** Go concurrency patterns, automated testing tools, Linux workflow optimization, and building clean web services.
 
 ---
 
 ### 🛠️ Tech Stack & Tooling
 
-#### **Languages & Core Technologies**
+#### **Languages & Systems**
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-#### **Frameworks & Runtimes**
+#### **Frameworks & Platforms**
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
-#### **Cloud, DevOps & Databases**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+#### **DevOps, Tools & Infrastructure**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-#### **Design & Creative Technologies**
-![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ---
 
-### 💡 Highlighted Focus Areas & Featured Work
+### 💡 Featured Open-Source Projects & Tooling
 
-| Focus Area | Key Technical Highlights | Primary Technologies |
-| :--- | :--- | :--- |
-| **POS & Catalog Management Systems** | High-reliability point-of-sale architecture, multi-item catalog indexing, real-time transaction processing. | `Go`, `Node.js`, `MySQL` |
-| **Enterprise CRM & API Connectors** | Automated data synchronization pipelines, robust error handling, third-party webhook integrations. | `Python`, `REST APIs`, `Docker` |
-| **Local Invoice Payment Engine** | Transaction management engine for local payment gateways with receipt generation and audit tracking. | `JavaScript`, `Django`, `AWS` |
-| **Modern E-Commerce Storefronts** | Responsive UI/UX design, optimized asset delivery, cross-browser performance tuning. | `HTML5`, `CSS3`, `JavaScript` |
+| Project | Description | Key Tech | Link |
+| :--- | :--- | :--- | :---: |
+| **01StudentTester** | Automated local testing runner designed for the Reboot01 learning platform ecosystem. | `TypeScript`, `Node.js` | [Repo](https://github.com/hussainalboori/01StudentTester) |
+| **Wget-Lite** | Concurrent HTTP file retrieval & web crawling CLI tool engineered in Go. | `Go`, `HTTP APIs` | [Repo](https://github.com/hussainalboori/Wget-Lite) |
+| **ASCII Art Converter Web** | Interactive web engine converting text streams into customizable ASCII art outputs. | `Go`, `HTML5`, `CSS3` | [Repo](https://github.com/hussainalboori/ASCII_Art_Converter_Web) |
+| **Tetromino Square Assembler** | High-performance backtracking algorithm for packing Tetromino blocks into minimal square grids. | `Go`, `Algorithms` | [Repo](https://github.com/hussainalboori/TetrominoSquareAssembler) |
+| **Password Manager** | Lightweight CLI credential management tool with encryption and safe vault storage. | `Go`, `Cryptography` | [Repo](https://github.com/hussainalboori/PasswordManagerGolang) |
+| **Linear Stats Analyzer** | Real-time statistical analysis tool calculating linear regression, variance, and data trends. | `Go`, `Mathematics` | [Repo](https://github.com/hussainalboori/linear-stats) |
+| **Obsidian Remote** | Containerized deployment environment running Obsidian.md accessible via web browser. | `Docker`, `Linux` | [Repo](https://github.com/hussainalboori/obsidian-remote) |
+| **Grocery Shop App** | Modern mobile e-commerce application featuring responsive UI and state management. | `Dart`, `Flutter` | [Repo](https://github.com/hussainalboori/grocery_shop_app) |
 
 ---
 
-### 📊 GitHub Activity & Statistics
+### 📊 GitHub Activity & Summary
 
 <p align="center">
   <a href="https://github.com/hussainalboori">
@@ -89,9 +88,9 @@ I specialize in building performant web applications, resilient backend microser
 
 ---
 
-### 🤝 Let's Connect
+### 🤝 Let's Connect & Collaborate
 
-Whether you're looking to discuss full-time software engineering roles, freelance opportunities, open-source projects, or tech infrastructure—my inbox is always open!
+Whether you're looking to discuss full-time software engineering roles, open-source Go projects, or freelance technical work—feel free to reach out!
 
 - 🌐 **Portfolio & Case Studies:** [alboori.com](http://www.alboori.com)
 - ✉️ **Direct Email:** [hussain@alboori.com](mailto:hussain@alboori.com)
@@ -101,5 +100,5 @@ Whether you're looking to discuss full-time software engineering roles, freelanc
 
 ---
 <p align="center">
-  <sub>Built with precision & passion by <b>Hussain Alboori</b> 🇧🇭</sub>
+  <sub>Built with precision by <b>Hussain Alboori</b> 🇧🇭</sub>
 </p>
