@@ -13,57 +13,55 @@
 
 ### 🚀 About Me
 
-I build performant systems, developer tooling, and modern web applications. My core expertise lies in **Go (Golang)** systems programming, **TypeScript/Node.js**, **Docker containerization**, and **Flutter mobile development**.
+I build performant backend systems, CLI utilities, and modern cross-platform applications. My core technical focus is in **Go (Golang)** systems engineering, **Dart / Flutter** mobile development, **Python**, and web technologies.
 
-- 🔭 **Currently Focused On:** Scalable backend services in Go, developer productivity utilities, and containerized dev environments.
-- ⚡ **Core Strengths:** Concurrent Go Programming, Custom CLI Tools, Algorithmic Problem Solving, API Integrations & Dockerization.
-- 🎓 **Ecosystem:** Developer at Reboot01 (01Edu platform network).
-- 💬 **Ask Me About:** Go concurrency patterns, automated testing tools, Linux workflow optimization, and building clean web services.
+- 🔭 **Currently Building:** High-performance Go microservices, CLI developer tools, and Flutter mobile applications.
+- ⚡ **Core Strengths:** Go Concurrency & Parallelism, Algorithm Design, Mobile UI & State Management, REST APIs.
+- 🎓 **Developer Network:** Reboot01 (01Edu platform ecosystem).
+- 💬 **Ask Me About:** Go architecture patterns, CLI tooling, Linux environments, and mobile UI design.
 
 ---
 
 ### 🛠️ Tech Stack & Tooling
 
-#### **Languages & Systems**
+#### **Languages & Core Systems**
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-#### **Frameworks & Platforms**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+#### **Frameworks & Runtimes**
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 
-#### **DevOps, Tools & Infrastructure**
+#### **DevOps & Tools**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ---
 
-### 💡 Featured Open-Source Projects & Tooling
+### 💡 Featured Projects & Tooling
 
 | Project | Description | Key Tech | Link |
 | :--- | :--- | :--- | :---: |
-| **01StudentTester** | Automated local testing runner designed for the Reboot01 learning platform ecosystem. | `TypeScript`, `Node.js` | [Repo](https://github.com/hussainalboori/01StudentTester) |
-| **Wget-Lite** | Concurrent HTTP file retrieval & web crawling CLI tool engineered in Go. | `Go`, `HTTP APIs` | [Repo](https://github.com/hussainalboori/Wget-Lite) |
-| **ASCII Art Converter Web** | Interactive web engine converting text streams into customizable ASCII art outputs. | `Go`, `HTML5`, `CSS3` | [Repo](https://github.com/hussainalboori/ASCII_Art_Converter_Web) |
-| **Tetromino Square Assembler** | High-performance backtracking algorithm for packing Tetromino blocks into minimal square grids. | `Go`, `Algorithms` | [Repo](https://github.com/hussainalboori/TetrominoSquareAssembler) |
-| **Password Manager** | Lightweight CLI credential management tool with encryption and safe vault storage. | `Go`, `Cryptography` | [Repo](https://github.com/hussainalboori/PasswordManagerGolang) |
-| **Linear Stats Analyzer** | Real-time statistical analysis tool calculating linear regression, variance, and data trends. | `Go`, `Mathematics` | [Repo](https://github.com/hussainalboori/linear-stats) |
-| **Obsidian Remote** | Containerized deployment environment running Obsidian.md accessible via web browser. | `Docker`, `Linux` | [Repo](https://github.com/hussainalboori/obsidian-remote) |
-| **Grocery Shop App** | Modern mobile e-commerce application featuring responsive UI and state management. | `Dart`, `Flutter` | [Repo](https://github.com/hussainalboori/grocery_shop_app) |
+| **Wget-Lite** | Concurrent HTTP file retrieval & web crawling CLI tool built in Go. | `Go`, `Concurrency` | [Repo](https://github.com/hussainalboori/Wget-Lite) |
+| **ASCII Art Converter Web** | Interactive web engine converting text streams into customizable ASCII art. | `Go`, `HTML5`, `CSS3` | [Repo](https://github.com/hussainalboori/ASCII_Art_Converter_Web) |
+| **Tetromino Square Assembler** | Algorithmic solver for arranging Tetromino blocks into minimal square grids. | `Go`, `Algorithms` | [Repo](https://github.com/hussainalboori/TetrominoSquareAssembler) |
+| **Password Manager** | Lightweight CLI credential management tool with safe vault storage. | `Go`, `Cryptography` | [Repo](https://github.com/hussainalboori/PasswordManagerGolang) |
+| **Linear Stats Analyzer** | Statistical analysis tool calculating linear regression, variance, and data trends. | `Go`, `Mathematics` | [Repo](https://github.com/hussainalboori/linear-stats) |
+| **Grocery Shop App** | E-commerce mobile app featuring responsive design and reactive state management. | `Dart`, `Flutter` | [Repo](https://github.com/hussainalboori/grocery_shop_app) |
+| **Weather App** | Cross-platform weather mobile application fetching real-time weather metrics. | `Dart`, `Flutter` | [Repo](https://github.com/hussainalboori/weather_app) |
+| **Booking Engine** | Backend reservation management service handling scheduling and user bookings. | `Python`, `Backend` | [Repo](https://github.com/hussainalboori/booking) |
 
 ---
 
-### 📊 GitHub Activity & Summary
+### 📊 GitHub Activity & Statistics
 
 <p align="center">
   <a href="https://github.com/hussainalboori">
