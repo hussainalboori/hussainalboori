@@ -1,50 +1,99 @@
-Hi 👋 My name is hussain alboori
-================================
+# Hi, I'm Hussain Alboori 👋
 
-Beginner Full Stack Developer
------------------------------
+**Full Stack Software Engineer & Systems Developer**  
+📍 Based in **Bahrain 🇧🇭** | 🌐 [alboori.com](http://www.alboori.com) | ✉️ [hussain@alboori.com](mailto:hussain@alboori.com)
 
-* 🌍  I'm based in Bahrain
-* 🖥️  See my portfolio at [My Portfolio](http://www.alboori.com)
-* ✉️  You can contact me at [hussain@alboori.com](mailto:hussain@alboori.com)
-* 🧠  I'm learning Golang and JS and HTML CSS
+[![Portfolio](https://img.shields.io/badge/Website-alboori.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](http://www.alboori.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hussain_Alboori-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hussain-alboori-b4845396/)
+[![Email](https://img.shields.io/badge/Email-hussain@alboori.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hussain@alboori.com)
+[![Discord](https://img.shields.io/badge/Discord-abojass__93-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/abojass_93)
+[![GitHub Followers](https://img.shields.io/github/followers/hussainalboori?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917)](https://www.github.com/hussainalboori)
 
-<a href="https://www.github.com/hussainalboori" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/hussainalboori?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+---
 
-### Skills
+### 🚀 About Me
 
+I specialize in building performant web applications, resilient backend microservices, and modern cloud infrastructure. My focus is on crafting scalable code architecture using **Go**, **JavaScript/Node.js**, **Python**, and cloud-native tools.
 
-<p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://go.dev/doc/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/go-colored.svg" width="36" height="36" alt="Go" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" width="36" height="36" alt="Java" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" /></a><a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rust-colored.svg" width="36" height="36" alt="Rust" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" width="36" height="36" alt="C" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" width="36" height="36" alt="MySQL" /></a><a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/django-colored.svg" width="36" height="36" alt="Django" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored.svg" width="36" height="36" alt="Amazon Web Services" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" /></a><a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a><a href="https://www.adobe.com/uk/products/illustrator.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/illustrator-colored.svg" width="36" height="36" alt="Illustrator" /></a><a href="https://www.adobe.com/uk/products/premiere.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/premierepro-colored.svg" width="36" height="36" alt="Premiere Pro" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" width="36" height="36" alt="Google Cloud" /></a>
+- 🔭 **Currently Building:** High-efficiency point-of-sale catalog solutions and automated API integration modules.
+- ⚡ **Core Strengths:** Full-Stack Architecture, REST & GraphQL APIs, Database Design, Containerization & Cloud Deployment.
+- 🎯 **Looking to Collaborate On:** Open-source Go utilities, microservice architectures, and modern web application frameworks.
+- 💬 **Ask Me About:** Backend API optimization, Linux deployment environments, and modern JavaScript design patterns.
+
+---
+
+### 🛠️ Tech Stack & Tooling
+
+#### **Languages & Core Technologies**
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+#### **Frameworks & Runtimes**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+
+#### **Cloud, DevOps & Databases**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+#### **Design & Creative Technologies**
+![Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white)
+![Premiere Pro](https://img.shields.io/badge/Adobe_Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+
+---
+
+### 💡 Highlighted Focus Areas & Featured Work
+
+| Focus Area | Key Technical Highlights | Primary Technologies |
+| :--- | :--- | :--- |
+| **POS & Catalog Management Systems** | High-reliability point-of-sale architecture, multi-item catalog indexing, real-time transaction processing. | `Go`, `Node.js`, `MySQL` |
+| **Enterprise CRM & API Connectors** | Automated data synchronization pipelines, robust error handling, third-party webhook integrations. | `Python`, `REST APIs`, `Docker` |
+| **Local Invoice Payment Engine** | Transaction management engine for local payment gateways with receipt generation and audit tracking. | `JavaScript`, `Django`, `AWS` |
+| **Modern E-Commerce Storefronts** | Responsive UI/UX design, optimized asset delivery, cross-browser performance tuning. | `HTML5`, `CSS3`, `JavaScript` |
+
+---
+
+### 📊 GitHub Activity & Statistics
+
+<p align="center">
+  <a href="https://github.com/hussainalboori">
+    <img src="https://github-readme-stats.vercel.app/api?username=hussainalboori&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Hussain's GitHub Stats" width="49%" />
+  </a>
+  <a href="https://github.com/hussainalboori">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hussainalboori&langs_count=8&layout=compact&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Top Languages" width="49%" />
+  </a>
 </p>
 
-
-### Socials
-
-<p align="left">
-  <a href="https://discord.com/users/abojass_93" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/discord.svg" width="32" height="32" />
-  </a>
-  <a href="https://www.github.com/hussainalboori" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" />
-  </a>
-  <a href="http://www.instagram.com/hussainalboorii" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" />
-  </a>
-  <a href="https://www.linkedin.com/in/hussain-alboori-b4845396/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" />
+<p align="center">
+  <a href="https://github.com/hussainalboori">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=hussainalboori&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub Streak Stats" width="99%" />
   </a>
 </p>
 
-### Badges
+---
 
-<b>My GitHub Stats</b>
+### 🤝 Let's Connect
 
-<a href="http://www.github.com/hussainalboori"><img src="https://github-readme-stats.vercel.app/api?username=hussainalboori&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="hussainalboori's GitHub stats" /></a>
+Whether you're looking to discuss full-time software engineering roles, freelance opportunities, open-source projects, or tech infrastructure—my inbox is always open!
 
-<a href="http://www.github.com/hussainalboori"><img src="https://github-readme-streak-stats.herokuapp.com/?user=hussainalboori&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+- 🌐 **Portfolio & Case Studies:** [alboori.com](http://www.alboori.com)
+- ✉️ **Direct Email:** [hussain@alboori.com](mailto:hussain@alboori.com)
+- 💼 **LinkedIn Profile:** [hussain-alboori](https://www.linkedin.com/in/hussain-alboori-b4845396/)
+- 💬 **Discord Handle:** `abojass_93`
+- 📸 **Instagram:** [@hussainalboorii](https://www.instagram.com/hussainalboorii)
 
-
-
-<a href="https://github.com/hussainalboori" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hussainalboori&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+---
+<p align="center">
+  <sub>Built with precision & passion by <b>Hussain Alboori</b> 🇧🇭</sub>
+</p>
