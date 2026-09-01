@@ -68,10 +68,16 @@ I specialize in building performant web applications, resilient backend microser
 
 <p align="center">
   <a href="https://github.com/hussainalboori">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=hussainalboori&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Hussain's GitHub Stats" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=hussainalboori&theme=2077" alt="GitHub Profile Details" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/hussainalboori">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=hussainalboori&theme=2077" alt="Repositories Per Language" />
   </a>
   <a href="https://github.com/hussainalboori">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hussainalboori&langs_count=8&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Top Languages" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=hussainalboori&theme=2077" alt="GitHub Stats Summary" />
   </a>
 </p>
 
