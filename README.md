@@ -1,63 +1,53 @@
-# Hi, I'm Hussain Alboori 👋
+# Hi, I'm Hussain Alboori 👋 | حسين البوري
 
-**Full Stack Software Engineer & Go Developer**  
-📍 Based in **Bahrain 🇧🇭** | 🌐 [alboori.com](http://www.alboori.com) | ✉️ [hussain@alboori.com](mailto:hussain@alboori.com)
+**Full-stack developer in Bahrain 🇧🇭. I build real-world apps in public, in Arabic and English.**
+Go · Next.js · TypeScript · Flutter · PostgreSQL · Docker
 
-[![Portfolio](https://img.shields.io/badge/Website-alboori.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](http://www.alboori.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hussain_Alboori-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hussain-alboori-b4845396/)
-[![Email](https://img.shields.io/badge/Email-hussain@alboori.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hussain@alboori.com)
-[![Discord](https://img.shields.io/badge/Discord-abojass__93-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/abojass_93)
-[![GitHub Followers](https://img.shields.io/github/followers/hussainalboori?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917)](https://www.github.com/hussainalboori)
-
----
-
-### 🚀 About Me
-
-I build performant backend systems, CLI utilities, and modern cross-platform applications. My core technical focus is in **Go (Golang)** systems engineering, **Dart / Flutter** mobile development, **Python**, and web technologies.
-
-- 🔭 **Currently Building:** High-performance Go microservices, CLI developer tools, and Flutter mobile applications.
-- ⚡ **Core Strengths:** Go Concurrency & Parallelism, Algorithm Design, Mobile UI & State Management, REST APIs.
-- 🎓 **Developer Network:** Reboot01 (01Edu platform ecosystem).
-- 💬 **Ask Me About:** Go architecture patterns, CLI tooling, Linux environments, and mobile UI design.
+[![Website](https://img.shields.io/badge/alboori.com-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alboori.com)
+[![Blog](https://img.shields.io/badge/Blog-AR%20%2F%20EN-34d399?style=for-the-badge&logo=rss&logoColor=white)](https://alboori.com/blog)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hussain-alboori-b4845396/)
+[![Instagram](https://img.shields.io/badge/Instagram-@hussainalboorii-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hussainalboorii)
 
 ---
 
-### 🛠️ Tech Stack & Tooling
+### 🚀 What I'm building
 
-#### **Languages & Core Systems**
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **[BirrCare](https://github.com/hussainalboori/BirrCare)** · رعاية بر | Open-source, self-hosted app that helps siblings coordinate 24/7 care for a parent after a stroke: double-dose prevention at the database level, crisis alerts, shift handovers, Arabic RTL. [Read the story →](https://alboori.com/blog/birrcare-family-care-app) | Go, SQLite, Next.js, SSE, Docker |
+| **[Brainiac](https://github.com/hussainalboori/brainiac)** | Self-hosted AI second brain: auto-tagging, knowledge graph and vector search with local LLMs. *In progress.* | Go, PostgreSQL + pgvector, Redis, Ollama, Vue 3 |
+| **[Velo](https://github.com/hussainalboori/velo)** | Flutter task manager that uses AI to break big goals into sub-tasks. | Flutter, Supabase, OpenAI, RevenueCat |
+| **[Horse Kingdom](https://alboori.com/projects/horse-kingdom)** | Equestrian e-commerce platform for a client: Flutter app, Next.js storefront and admin, Go API. *Client work.* | Go, Echo, PostgreSQL, Redis, Flutter, Next.js |
+| **[EcomSaaS](https://alboori.com/projects/ecomsaas)** | Multi-tenant e-commerce SaaS with a visual page builder and Arabic RTL. *In development.* | Go, PostgreSQL, Redis, MinIO, Next.js |
+| **[Multi-Branch POS](https://alboori.com/projects/pos-inventory)** | Point-of-sale and inventory for an auto parts retailer, on the edge. *Client work.* | TypeScript, Hono, Cloudflare Workers, Supabase |
 
-#### **Frameworks & Runtimes**
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-
-#### **DevOps & Tools**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+More case studies at **[alboori.com](https://alboori.com/#projects)**.
 
 ---
 
-### 💡 Featured Projects & Tooling
+### ✍️ What I share
 
-| Project | Description | Key Tech | Link |
-| :--- | :--- | :--- | :---: |
-| **Wget-Lite** | Concurrent HTTP file retrieval & web crawling CLI tool built in Go. | `Go`, `Concurrency` | [Repo](https://github.com/hussainalboori/Wget-Lite) |
-| **ASCII Art Converter Web** | Interactive web engine converting text streams into customizable ASCII art. | `Go`, `HTML5`, `CSS3` | [Repo](https://github.com/hussainalboori/ASCII_Art_Converter_Web) |
-| **Tetromino Square Assembler** | Algorithmic solver for arranging Tetromino blocks into minimal square grids. | `Go`, `Algorithms` | [Repo](https://github.com/hussainalboori/TetrominoSquareAssembler) |
-| **Password Manager** | Lightweight CLI credential management tool with safe vault storage. | `Go`, `Cryptography` | [Repo](https://github.com/hussainalboori/PasswordManagerGolang) |
-| **Linear Stats Analyzer** | Statistical analysis tool calculating linear regression, variance, and data trends. | `Go`, `Mathematics` | [Repo](https://github.com/hussainalboori/linear-stats) |
-| **Grocery Shop App** | E-commerce mobile app featuring responsive design and reactive state management. | `Dart`, `Flutter` | [Repo](https://github.com/hussainalboori/grocery_shop_app) |
-| **Weather App** | Cross-platform weather mobile application fetching real-time weather metrics. | `Dart`, `Flutter` | [Repo](https://github.com/hussainalboori/weather_app) |
-| **Booking Engine** | Backend reservation management service handling scheduling and user bookings. | `Python`, `Backend` | [Repo](https://github.com/hussainalboori/booking) |
+- 🛠️ **Build in public:** what I built, what broke, and what I'd do differently.
+- 🔄 **Career switch:** from telephone operator to full-stack developer through Reboot Coding Institute.
+- 🇸🇦 **Arabic tech explainers:** self-hosting, Go and AI tools, in plain Arabic.
+- 🇧🇭 **Bahrain tech scene:** events, programs and local builders.
+
+---
+
+### 🛠️ Stack I use day to day
+
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
 
@@ -86,17 +76,10 @@ I build performant backend systems, CLI utilities, and modern cross-platform app
 
 ---
 
-### 🤝 Let's Connect & Collaborate
+### 🤝 Let's connect
 
-Whether you're looking to discuss full-time software engineering roles, open-source Go projects, or freelance technical work—feel free to reach out!
+Follow along on [LinkedIn](https://www.linkedin.com/in/hussain-alboori-b4845396/) and [Instagram](https://www.instagram.com/hussainalboorii), read the [blog](https://alboori.com/blog), or email [hussain@alboori.com](mailto:hussain@alboori.com).
 
-- 🌐 **Portfolio & Case Studies:** [alboori.com](http://www.alboori.com)
-- ✉️ **Direct Email:** [hussain@alboori.com](mailto:hussain@alboori.com)
-- 💼 **LinkedIn Profile:** [hussain-alboori](https://www.linkedin.com/in/hussain-alboori-b4845396/)
-- 💬 **Discord Handle:** `abojass_93`
-- 📸 **Instagram:** [@hussainalboorii](https://www.instagram.com/hussainalboorii)
-
----
 <p align="center">
-  <sub>Built with precision by <b>Hussain Alboori</b> 🇧🇭</sub>
+  <sub>Built in Bahrain 🇧🇭 by <b>Hussain Alboori</b></sub>
 </p>
